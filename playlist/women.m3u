@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="ICC Women's Vs Trophy Schedule" tvg-logo="" group-title="Cricket",ICC Women's Vs Trophy Schedule
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 #EXTINF:-1 tvg-name="BBL Women's Vs BBL Women's" tvg-logo="" group-title="Cricket",BBL Women's Vs BBL Women's
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1
