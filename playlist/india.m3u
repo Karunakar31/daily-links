@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="India Vs Sri Lanka" tvg-logo="" group-title="Cricket",India Vs Sri Lanka
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="India Vs Sri Lanka" tvg-logo="" group-title="Cricket",India Vs Sri Lanka
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 #EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
 https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8
 #EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women

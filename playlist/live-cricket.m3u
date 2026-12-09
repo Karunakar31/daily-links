@@ -1,15 +1,29 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="" group-title="Cricket",West Indies Women Vs Pakistan Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="" group-title="Cricket",West Indies Women Vs Pakistan Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="" group-title="Cricket",West Indies Women Vs Pakistan Women
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="" group-title="Cricket",West Indies Women Vs Pakistan Women
+#EXTINF:-1 tvg-name="Pakistan Under-19 Vs England Under-19" tvg-logo="" group-title="Cricket",Pakistan Under-19 Vs England Under-19
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="" group-title="Cricket",West Indies Women Vs Pakistan Women
+#EXTINF:-1 tvg-name="Pakistan Under-19 Vs England Under-19" tvg-logo="" group-title="Cricket",Pakistan Under-19 Vs England Under-19
 http://103.16.24.4:8083/4.m3u8
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+http://193.47.62.41/hls/A333Q.m3u8
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+https://nadia01eo.tn76degree12ec3out.cfd
