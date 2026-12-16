@@ -1,18 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
-https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
 #EXTINF:-1 tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="" group-title="Cricket",West Indies Women Vs Pakistan Women
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
@@ -35,3 +21,17 @@ https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
