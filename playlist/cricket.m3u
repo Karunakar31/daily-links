@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="AUS vs NZ" tvg-logo="" group-title="Cricket",AUS vs NZ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd
 #EXTINF:-1 tvg-name="AUS vs NZ" tvg-logo="" group-title="Cricket",AUS vs NZ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -13,8 +13,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 #EXTINF:-1 tvg-name="AUS vs NZ" tvg-logo="" group-title="Cricket",AUS vs NZ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd
 #EXTINF:-1 tvg-name="AUS vs NZ" tvg-logo="" group-title="Cricket",AUS vs NZ
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-name="AUS vs NZ" tvg-logo="" group-title="Cricket",AUS vs NZ
@@ -27,26 +27,68 @@ http://193.47.62.55/hls/55GGG.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+#EXTINF:-1 tvg-name="SL-W vs AUS-W" tvg-logo="" group-title="Cricket",SL-W vs AUS-W
+https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
+#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
-http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8
-#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
+#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
+#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
+https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8
+#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
+https://spchx.bondsplive.site/167590/logosp.webp
+#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women Vs Australia Women
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women Vs Australia Women
+https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO
+#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
+#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
+#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
+https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8
 #EXTINF:-1 tvg-name="ILT20 vs ILT20" tvg-logo="" group-title="Cricket",ILT20 vs ILT20
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
@@ -149,70 +191,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-name="SA-W vs IND-W" tvg-logo="" group-title="Cricket",SA-W vs IND-W
 http://193.47.62.59/hls/AAAA.m3u8
-#EXTINF:-1 tvg-name="SL-W vs AUS-W" tvg-logo="" group-title="Cricket",SL-W vs AUS-W
-https://no_link.m3u8
 #EXTINF:-1 tvg-name="STA vs STR" tvg-logo="" group-title="Cricket",STA vs STR
 https://no_link.m3u8
 #EXTINF:-1 tvg-name="THU vs SIX" tvg-logo="" group-title="Cricket",THU vs SIX
 https://no_link.m3u8
-#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd
-#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd
-#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8
-#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
-https://spchx.bondsplive.site/167590/logosp.webp
-#EXTINF:-1 tvg-name="U19 Asia Cup vs U19 Asia Cup" tvg-logo="" group-title="Cricket",U19 Asia Cup vs U19 Asia Cup
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women Vs Australia Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d56f1a8deb6c90044c22adfc8efce24e:69ea1bc6782dd56542d5b72f46795cb8
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd
-#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d56f1a8deb6c90044c22adfc8efce24e:69ea1bc6782dd56542d5b72f46795cb8
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd
-#EXTINF:-1 tvg-name="Asia Cup Vs Asia Cup" tvg-logo="" group-title="Cricket",Asia Cup Vs Asia Cup
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8
 #EXTINF:-1 tvg-name="ILT T20 Vs ILT T20" tvg-logo="" group-title="Cricket",ILT T20 Vs ILT T20
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
@@ -253,6 +235,16 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-name="South Africa Women Vs India Women" tvg-logo="" group-title="Cricket",South Africa Women Vs India Women
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
+#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd
+#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
+https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8
 #EXTINF:-1 tvg-name="SA vs ENG" tvg-logo="" group-title="Cricket",SA vs ENG
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
@@ -271,3 +263,17 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-name="SA vs ENG" tvg-logo="" group-title="Cricket",SA vs ENG
 http://193.47.62.44/hls/KKKKA.m3u8
+#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-name="WI-W vs PAK-W" tvg-logo="" group-title="Cricket",WI-W vs PAK-W
+http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8
