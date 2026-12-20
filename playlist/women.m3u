@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women Vs Australia Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-name="Sri Lanka Women Vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women Vs Australia Women
-https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO
 #EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41
