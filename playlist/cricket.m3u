@@ -1,8 +1,14 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
-https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
-https://khala.futvivosk.com/global/nba12/index.m3u8?token=e598fa821ccc7894f59012cdf583c1899cfe8319-e9-1798029018-1797975018
+https://khala.futvivosk.com/global/nba12/index.m3u8?token=c4fd442feef16a8d676eabe6bf72f88926c467d0-d8-1798079425-1798025425
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
@@ -107,35 +113,55 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
+#EXTINF:-1 tvg-name="Central Hinds vs Wellington Blaze" tvg-logo="" group-title="Cricket",Central Hinds vs Wellington Blaze
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Auckland Hearts vs Northern Brave Women" tvg-logo="" group-title="Cricket",Auckland Hearts vs Northern Brave Women
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Otago Sparks vs Canterbury Magicians" tvg-logo="" group-title="Cricket",Otago Sparks vs Canterbury Magicians
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Central Stags vs Wellington Firebirds" tvg-logo="" group-title="Cricket",Central Stags vs Wellington Firebirds
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Auckland Aces vs Northern Districts" tvg-logo="" group-title="Cricket",Auckland Aces vs Northern Districts
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Otago Volts vs Canterbury" tvg-logo="" group-title="Cricket",Otago Volts vs Canterbury
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Akcel United Kabul vs Kandahar Warriors" tvg-logo="" group-title="Cricket",Akcel United Kabul vs Kandahar Warriors
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Royal Challengers Bengaluru vs Mumbai Indians" tvg-logo="" group-title="Cricket",Royal Challengers Bengaluru vs Mumbai Indians
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Delhi Capitals vs Royal Challengers Bengaluru" tvg-logo="" group-title="Cricket",Delhi Capitals vs Royal Challengers Bengaluru
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Sunrisers Eastern Cape vs Pretoria Capitals" tvg-logo="" group-title="Cricket",Sunrisers Eastern Cape vs Pretoria Capitals
+https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="Sri Lanka Women vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women vs Australia Women
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
-http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades" tvg-logo="" group-title="Cricket",Sydney Sixers vs Melbourne Renegades
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
 http://193.47.62.41/hls/WWWWWAA.m3u8
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
+https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8

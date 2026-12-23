@@ -1,2 +1,9 @@
 #EXTM3U
-
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8

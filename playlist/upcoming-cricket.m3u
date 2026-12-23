@@ -1,8 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Adelaide Strikers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Adelaide Strikers vs Sydney Thunder
-https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
-https://khala.futvivosk.com/global/nba12/index.m3u8?token=e598fa821ccc7894f59012cdf583c1899cfe8319-e9-1798029018-1797975018
+https://khala.futvivosk.com/global/nba12/index.m3u8?token=c4fd442feef16a8d676eabe6bf72f88926c467d0-d8-1798079425-1798025425
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
@@ -107,3 +105,23 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
+#EXTINF:-1 tvg-name="Central Hinds vs Wellington Blaze" tvg-logo="" group-title="Cricket",Central Hinds vs Wellington Blaze
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Auckland Hearts vs Northern Brave Women" tvg-logo="" group-title="Cricket",Auckland Hearts vs Northern Brave Women
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Otago Sparks vs Canterbury Magicians" tvg-logo="" group-title="Cricket",Otago Sparks vs Canterbury Magicians
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Central Stags vs Wellington Firebirds" tvg-logo="" group-title="Cricket",Central Stags vs Wellington Firebirds
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Auckland Aces vs Northern Districts" tvg-logo="" group-title="Cricket",Auckland Aces vs Northern Districts
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Otago Volts vs Canterbury" tvg-logo="" group-title="Cricket",Otago Volts vs Canterbury
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Akcel United Kabul vs Kandahar Warriors" tvg-logo="" group-title="Cricket",Akcel United Kabul vs Kandahar Warriors
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Royal Challengers Bengaluru vs Mumbai Indians" tvg-logo="" group-title="Cricket",Royal Challengers Bengaluru vs Mumbai Indians
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Delhi Capitals vs Royal Challengers Bengaluru" tvg-logo="" group-title="Cricket",Delhi Capitals vs Royal Challengers Bengaluru
+https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-name="Sunrisers Eastern Cape vs Pretoria Capitals" tvg-logo="" group-title="Cricket",Sunrisers Eastern Cape vs Pretoria Capitals
+https://playztv.pages.dev/sss/index.m3u8
