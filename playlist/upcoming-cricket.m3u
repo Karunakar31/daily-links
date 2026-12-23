@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-name="New Zealand Women Vs Bangladesh Women" tvg-logo="" group-title="Cricket",New Zealand Women Vs Bangladesh Women
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
