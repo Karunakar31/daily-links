@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
-http://193.47.62.44/hls/KIKIKIAA.m3u8
+https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436

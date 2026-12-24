@@ -1,46 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-http://193.47.62.41/hls/WWWWWAA.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes" tvg-logo="" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes
-https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
-http://193.47.62.44/hls/KIKIKIAA.m3u8
+https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
@@ -85,8 +49,6 @@ https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/
 https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8?
 #EXTINF:-1 tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Cricket",India vs Sri Lanka
 https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8?
-#EXTINF:-1 tvg-name="FATA Cheetas vs Peshawar Markhors" tvg-logo="" group-title="Cricket",FATA Cheetas vs Peshawar Markhors
-https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
