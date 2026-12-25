@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
