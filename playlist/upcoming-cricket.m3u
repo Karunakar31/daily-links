@@ -35,6 +35,28 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
 https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+http://193.47.62.44/hls/QAQAQAAAAAa.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-name="Akcel United Kabul vs Kandahar Warriors" tvg-logo="" group-title="Cricket",Akcel United Kabul vs Kandahar Warriors
 https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="Royal Challengers Bengaluru vs Mumbai Indians" tvg-logo="" group-title="Cricket",Royal Challengers Bengaluru vs Mumbai Indians
