@@ -1,17 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Auckland Hearts vs Northern Brave Women" tvg-logo="" group-title="Cricket",Auckland Hearts vs Northern Brave Women
-https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="Sri Lanka Women vs Australia Women" tvg-logo="" group-title="Cricket",Sri Lanka Women vs Australia Women
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-https://live.msnetworks.net/a-sports/master.m3u8
