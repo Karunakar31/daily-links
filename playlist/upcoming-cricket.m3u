@@ -1,36 +1,24 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-name="D3 Trophy T20 vs D3 Trophy T20" tvg-logo="" group-title="Cricket",D3 Trophy T20 vs D3 Trophy T20
-https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
-http://193.47.62.44/hls/QAQAQAAAAAa.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
-https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-name="Brisbane Heat vs Adelaide Strikers" tvg-logo="" group-title="Cricket",Brisbane Heat vs Adelaide Strikers
-http://193.47.62.55/hls/IBBB.m3u8
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
+https://gere5tgtrhhrtygtdf.pages.dev/main/secure/6ffc61f93295b52b3ff43b9dd9d10a246dd4d0f291ce61680956029c3380a3d1/1798354585/fox-sports-501.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
+https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-name="Hobart Hurricanes vs Melbourne Stars" tvg-logo="" group-title="Cricket",Hobart Hurricanes vs Melbourne Stars
 https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="Akcel United Kabul vs Kandahar Warriors" tvg-logo="" group-title="Cricket",Akcel United Kabul vs Kandahar Warriors
