@@ -1,3 +1,5 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
+https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="India vs Zimbabwe" tvg-logo="" group-title="Cricket",India vs Zimbabwe
-https://khala.futvivosk.com/global/nba9/index.m3u8?token=4b3e3ba24e753624b72ea6fe7367d30a16213d8f-11-1798527612-1798473612
+https://khala.futvivosk.com/global/nba3/index.m3u8?token=9864ea6fdcf293a869477e4c62dd56e87bf23d4f-ea-1798554608-1798500608
