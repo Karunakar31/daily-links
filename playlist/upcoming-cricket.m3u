@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="" group-title="Cricket",South Africa Women vs India Women
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
-#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Cricket",Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -53,8 +37,32 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 #EXTINF:-1 tvg-name="Perth Scorchers vs Sydney Thunder" tvg-logo="" group-title="Cricket",Perth Scorchers vs Sydney Thunder
 http://193.47.62.55/hls/IBBB.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+http://193.47.62.44/hls/55666.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="" group-title="Cricket",South Africa vs England
+https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-name="India vs Zimbabwe" tvg-logo="" group-title="Cricket",India vs Zimbabwe
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=bbc477dca8af2fd6857661673569ab775e1a481f-b4-1798594206-1798540206
+https://khala.futvivosk.com/global/nba3/index.m3u8?token=25ccd16d3802ecb219acb37f2465659105864ef9-0d-1798614008-1798560008
 #EXTINF:-1 tvg-name="Akcel United Kabul vs Kandahar Warriors" tvg-logo="" group-title="Cricket",Akcel United Kabul vs Kandahar Warriors
 https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-name="Royal Challengers Bengaluru vs Mumbai Indians" tvg-logo="" group-title="Cricket",Royal Challengers Bengaluru vs Mumbai Indians
