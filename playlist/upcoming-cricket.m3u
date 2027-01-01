@@ -35,3 +35,5 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-name="SA vs ENG" tvg-logo="" group-title="Cricket",SA vs ENG
 http://193.47.62.44/hls/55666.m3u8
+#EXTINF:-1 tvg-name="THU vs SCO" tvg-logo="" group-title="Cricket",THU vs SCO
+https://no.link
