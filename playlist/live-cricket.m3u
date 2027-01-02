@@ -3,21 +3,3 @@
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-name="D3 T20 Vs D3 T20" tvg-logo="" group-title="Cricket",D3 T20 Vs D3 T20
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-http://193.47.62.50/hls/SSSSAA.m3u8
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-http://www.fawanews.sc/
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd

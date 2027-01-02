@@ -8,19 +8,25 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
+https://tapmad.com/
+#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-http://193.47.62.50/hls/SSSSAA.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-http://www.fawanews.sc/
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
+http://193.47.62.55/hls/bbbbAAAA.m3u8
+#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
+https://nadia01eo.tn76degree12ec3out.cfd
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-name="Sydney Sixers Vs Adelaide Strikers" tvg-logo="" group-title="Cricket",Sydney Sixers Vs Adelaide Strikers
 https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-name="South Africa Vs England" tvg-logo="" group-title="Cricket",South Africa Vs England
