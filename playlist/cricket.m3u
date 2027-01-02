@@ -5,18 +5,10 @@ http://103.209.196.22:84/feed1001/index.m3u8
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
 http://193.47.62.50/hls/SSSSAA.m3u8
 #EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
@@ -29,10 +21,12 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="BBL Vs BBL" tvg-logo="" group-title="Cricket",BBL Vs BBL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 tvg-name="Sydney Sixers Vs Adelaide Strikers" tvg-logo="" group-title="Cricket",Sydney Sixers Vs Adelaide Strikers
+https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-name="South Africa Vs England" tvg-logo="" group-title="Cricket",South Africa Vs England
+https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-name="India Vs Zimbabwe" tvg-logo="" group-title="Cricket",India Vs Zimbabwe
+https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-name="Australia Vs New Zealand" tvg-logo="" group-title="Cricket",Australia Vs New Zealand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c19d0298c5dce45b32cd36b1d70e2c9:834a97a8263018b96da3449e2ffb07ef
